@@ -1,0 +1,162 @@
+
+/* Custom CSS */
+:root {
+    --primary-color: #007bff; /* Bootstrap primary blue */
+    --text-color: #333;
+    --bg-light: #f8f9fa;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    color: var(--text-color);
+}
+
+/* Header/Hero Section Styling */
+header {
+    background: var(--bg-light) !important;
+    padding-top: 5rem !important;
+    padding-bottom: 5rem !important;
+}
+
+/* Navbar Customization */
+.navbar-brand {
+    font-weight: bold;
+    font-size: 1.5rem;
+}
+
+/* Section Headings */
+h2 {
+    color: var(--primary-color);
+    border-bottom: 2px solid var(--primary-color);
+    padding-bottom: 0.5rem;
+    margin-bottom: 2rem;
+}
+
+/* Project Card Customization (For projects.html) */
+.project-card {
+    transition: transform 0.3s ease-in-out;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+.project-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.2);
+}
+
+/* Blog Summary Styling (For blog.html) */
+.blog-summary {
+    border-bottom: 1px solid #eee;
+    padding: 1.5rem 0;
+}
+.blog-summary:last-child {
+    border-bottom: none;
+}
+.read-more {
+    color: var(--primary-color);
+    text-decoration: none;
+    font-weight: bold;
+}
+/* --------------------
+   Blog List Styling
+-------------------- */
+.blog-summary {
+  border-bottom: 1px solid #e5e5e5;
+  padding-bottom: 1.2rem;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.blog-summary:last-child {
+  border-bottom: none;
+}
+
+.blog-summary h3 {
+  font-size: 1.4rem;
+  font-weight: 600;
+  margin-bottom: 0.5rem;
+}
+
+.blog-summary h3 a {
+  color: #0d6efd;
+  text-decoration: none;
+}
+
+.blog-summary h3 a:hover {
+  text-decoration: underline;
+}
+
+.blog-summary p {
+  margin-bottom: 0.8rem;
+  color: #444;
+}
+
+.blog-summary .read-more {
+  font-weight: 500;
+  color: #0d6efd;
+  text-decoration: none;
+  transition: color 0.3s ease;
+}
+
+.blog-summary .read-more:hover {
+  color: #0a58ca;
+  text-decoration: underline;
+}
+
+/* Add hover effect to whole article */
+.blog-summary:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 3px 10px rgba(0, 0, 0, 0.08);
+  border-radius: 6px;
+  padding: 1rem;
+  background-color: #fff;
+}
+
+/* --------------------
+   Contact Form Styling
+-------------------- */
+#contact-form-container {
+  max-width: 700px;
+  margin: 0 auto;
+  padding: 2rem;
+  background: #ffffff;
+  border-radius: 10px;
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.08);
+}
+
+#contact-form-container h2 {
+  font-size: 2rem;
+  margin-bottom: 1.5rem;
+  font-weight: 600;
+}
+
+#contact-form-container .form-control {
+  border-radius: 8px;
+  padding: 0.8rem;
+  font-size: 1rem;
+}
+
+#contact-form-container button {
+  border-radius: 8px;
+  padding: 0.7rem 1.5rem;
+  font-size: 1.05rem;
+  font-weight: 500;
+}
+
+/* Bootstrap success alert tweaks */
+.alert-success {
+  font-size: 0.95rem;
+  border-radius: 8px;
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.08);
+}
+
+/* --------------------
+   Responsive Fixes
+-------------------- */
+@media (max-width: 768px) {
+  .blog-summary h3 {
+    font-size: 1.2rem;
+  }
+
+  #contact-form-container {
+    padding: 1.2rem;
+  }
+}

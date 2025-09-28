@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact - Rapolu Sairam</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="portfolio.css">
+</head>
+<body>
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark sticky-top">
+        <div class="container">
+            <a class="navbar-brand" href="index.html">Rapolu Sairam</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link" href="index.html">About</a></li>
+                    <li class="nav-item"><a class="nav-link" href="projects.html">Projects</a></li>
+                    <li class="nav-item"><a class="nav-link" href="blog.html">Blog</a></li>
+                    <li class="nav-item"><a class="nav-link active" href="contact.html">Contact</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <section id="contact" class="container my-5">
+        <h2>Get In Touch</h2>
+        <h2 class="lead">Have a project idea, a job offer, or just want to say hi? Send me a message!</h2>
+        
+        <div class="row justify-content-center">
+            <div class="col-lg-8" id="contact-form-container">
+                <form action="YOUR_FORMSPREE_ENDPOINT" method="POST" id="contact-form">
+                    
+                    <div class="mb-3">
+                        <label for="name" class="form-label">Name</label>
+                        <input type="text" class="form-control" id="name" name="name" required>
+                    </div>
+
+                    <div class="mb-3">
+                        <label for="email" class="form-label">Email address</label>
+                        <input type="email" class="form-control" id="email" name="_replyto" required>
+                        <div class="form-text">I'll never share your email with anyone else.</div>
+                    </div>
+
+                    <div class="mb-3">
+                        <label for="subject" class="form-label">Subject</label>
+                        <input type="text" class="form-control" id="subject" name="subject" required>
+                    </div>
+
+                    <div class="mb-3">
+                        <label for="message" class="form-label">Message</label>
+                        <textarea class="form-control" id="message" name="message" rows="5" required></textarea>
+                    </div>
+
+                    <button type="submit" class="btn btn-primary">Send Message</button>
+                    <input type="hidden" name="_next" value="https://sainetha1909@gmail.com/contact.html?success=true" />
+                </form>
+                </div>
+        </div>
+
+        <div class="text-center mt-5">
+            <h4>Find Me Online</h4>
+            <p>
+                <a href="https://www.linkedin.com/in/sairam-rapolu-a0740130a?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app"><img src="./image/linkedin.jpeg" alt="Profile Picture" style="width: 50px; height: 50px; object-fit: cover;"> </a>     |
+                <a href="https://www.instagram.com/sai_netha6?igsh=b3BoNjJiaml3bHNn"><img src="./image/insta.jpeg"alt="Profile Picture" style="width: 60px; height: 50px; object-fit: cover;"></a>                            |
+                <a href="https://github.com/sainetha6" class="text-primary ms-3"><img src="./image/github.jpeg" alt="Profile Picture" style="width: 60px; height: 55px; object-fit: cover;"></a>                              |
+                <a href="mailto:sainetha1909@gmail.com?subject=Hello&body=I%20want%20to%20contact%20you">
+                  <img src="./image/gmail.jpeg" alt="Mail Me" style="width:60px; height:auto; cursor:pointer;"></a>   |
+            </p>
+        </div>
+    </section>
+
+    <footer class="bg-dark text-white text-center py-3 mt-5">
+        <p>&copy; 2025 Your Name. All rights reserved.</p>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="portfolio.js"></script>
+</body>
+</html>
